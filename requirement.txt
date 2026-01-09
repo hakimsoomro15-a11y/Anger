@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+tensorflow
+keras
+joblib
+plotly
+matplotlib
+seaborn
+streamlit
+streamlit-aggrid
+Pillow
+requests
+python-dotenv
